@@ -1,0 +1,11 @@
+# Non-notebook files & folders
+Readme.md
+mlruns/
+config.json
+optuna_studies/
+confusion_matrix.png
+pytorch_model.bin
+dataset/
+simple-cnn/
+mlflow.db
+.env
